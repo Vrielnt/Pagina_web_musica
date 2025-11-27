@@ -1,0 +1,85 @@
+/* Estilo para el contenedor principal del pie de página */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo para el pie de página */
+.pie-de-pagina {
+    background-color: #070B0C; /* Color de fondo del pie de página */
+    color: #5F7077; /* Color del texto en el pie de página */
+    padding: 40px 0;
+}
+
+.pie-de-pagina h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.pie-de-pagina ul {
+    list-style: none;
+    padding: 0;
+}
+
+.pie-de-pagina ul li {
+    margin-bottom: 10px;
+}
+
+.pie-de-pagina a {
+    color: #5F7077; /* Color de los enlaces en el pie de página */
+    text-decoration: none;
+}
+
+/* Estilo para los íconos de redes sociales */
+.social-icons {
+    list-style: none;
+    padding: 0;
+}
+
+.social-icons li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.social-icons a {
+    color: #5F7077; /* Color de los íconos de redes sociales */
+    text-decoration: none;
+    font-size: 24px;
+}
+
+/* Estilo para el formulario de suscripción */
+.newsletter {
+    background-color: #1C272D; /* Color de fondo del formulario de suscripción */
+    padding: 40px 0;
+    text-align: center;
+}
+
+.newsletter h4 {
+    font-size: 18px;
+    color: #5F7077;
+    margin-bottom: 20px;
+}
+
+.newsletter p {
+    color: #5F7077;
+    margin-bottom: 20px;
+}
+
+.newsletter input[type="email"] {
+    width: 70%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.newsletter button {
+    background-color: #46574D; /* Color de fondo del botón de suscripción */
+    color: #5F7077; /* Color del texto del botón */
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Añadir estilos adicionales según sea necesario */

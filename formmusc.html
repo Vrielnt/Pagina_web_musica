@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="forms.css"> <!-- Enlazar a tu archivo de hoja de estilos CSS -->
+</head>
+<body>
+    <div class="contenedor-formulario">
+        <div class="formulario-musica">
+            <h2>Formulario de Música</h2>
+            <form action="arch.php" method="post" enctype="multipart/form-data">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="text" id="telefono" name="telefono" required>
+
+                <label for="edad">Edad:</label>
+                <input type="text" id="edad" name="edad" required>
+
+                <label for="archivo">Archivo de Música:</label>
+                <input type="file" id="archivo" name="archivo" required>
+
+                <input type="submit" value="Enviar">
+            </form>
+        </div>
+    </div>
+</body>
+</html>

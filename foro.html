@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="foro.css"> <!-- Enlazar a tu archivo de hoja de estilos CSS -->
+</head>
+<body>
+    <div class="foro-musica">
+        <div class="comentarios">
+            <h2>Foro de Música</h2>
+            <!-- Listado de comentarios -->
+            <div class="comentario">
+                <h3>Usuario 1</h3>
+                <p>¡Gran canción! Me encanta.</p>
+            </div>
+            <div class="comentario">
+                <h3>Usuario 2</h3>
+                <p>¿Alguien más escuchó esta canción en vivo?</p>
+            </div>
+            <!-- Agrega más comentarios según sea necesario -->
+        </div>
+        
+        <div class="formulario-comentario">
+            <h2>Deja tu Comentario</h2>
+            <form id="comment-form">
+                <label for="usuario">Usuario:</label>
+                <input type="text" id="usuario" name="usuario" required>
+
+                <label for="comentario">Comentario:</label>
+                <textarea id="comentario" name="comentario" required></textarea>
+
+                <input type="submit" value="Publicar Comentario">
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript para manejar el envío de comentarios
+        const commentForm = document.getElementById("comment-form");
+        const commentContainer = document.querySelector(".comentarios");
+
+        commentForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const usuario = commentForm.usuario.value;
+            const comentario = commentForm.comentario.value;
+
+            if (usuario && comentario) {
+                const newComment = document.createElement("div");
+                newComment.classList.add("comentario");
+                newComment.innerHTML = `
+                    <h3>${usuario}</h3>
+                    <p>${comentario}</p>
+                `;
+                commentContainer.appendChild(newComment);
+
+                commentForm.reset();
+            }
+        });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,61 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos del carrusel */
+.carrusel {
+    width: 80%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.carrusel-imagenes {
+    display: flex;
+    animation: desplazamiento 10s infinite; /* Agrega una animación de desplazamiento automático */
+}
+
+.imagen {
+    min-width: 100%;
+    flex: 0 0 auto;
+}
+
+/* Estilo para la imagen activa */
+.imagen.active {
+    flex: 0 0 100%;
+    transition: flex 0.5s;
+}
+
+/* Animación de desplazamiento */
+@keyframes desplazamiento {
+    0% {
+        transform: translateX(0%);
+    }
+    20% {
+        transform: translateX(0%);
+    }
+    25% {
+        transform: translateX(-100%);
+    }
+    45% {
+        transform: translateX(-100%);
+    }
+    50% {
+        transform: translateX(-200%);
+    }
+    70% {
+        transform: translateX(-200%);
+    }
+    75% {
+        transform: translateX(-300%);
+    }
+    95% {
+        transform: translateX(-300%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+

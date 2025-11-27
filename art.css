@@ -1,0 +1,44 @@
+/* Estilo para el contenedor de artistas destacados */
+.artistas-destacados {
+    background-color: #1C272D; /* Color de fondo */
+    color: #fff; /* Color del texto */
+    padding: 20px;
+}
+
+/* Estilo para el título */
+.artistas-destacados h2 {
+    font-size: 24px;
+    text-align: center; /* Alineación al centro */
+    margin-bottom: 20px;
+}
+
+/* Estilo para cada artista */
+.artista {
+    border: 1px solid #46574D; /* Borde alrededor de cada artista */
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+/* Estilo para el nombre del artista */
+.artista h3 {
+    font-size: 18px;
+    text-align: center; /* Alineación al centro */
+    margin: 10px 0;
+}
+
+/* Estilo para las imágenes de los artistas */
+.artista img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Estilo para la descripción del artista */
+.artista p {
+    font-size: 16px;
+    text-align: justify; /* Alineación justificada */
+}
+

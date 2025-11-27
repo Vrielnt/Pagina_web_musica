@@ -1,0 +1,53 @@
+/* Estilos del formulario de música */
+.formulario-musica {
+    background-color: #EDDCE2; /* Color de fondo del formulario */
+    color: #070B0C; /* Color del texto en el formulario */
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    clear: right; /* Limpia el float para evitar colisiones con elementos anteriores */
+}
+
+.formulario-musica h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: right; /* Alineación a la derecha */
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: right; /* Alineación a la derecha */
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 20%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #B4AFB3; /* Cambio del color del borde */
+    border-radius: 5px;
+    background-color: #D5D0D4; /* Cambio del color de fondo de los campos de entrada */
+    color: #070B0C; /* Cambio del color del texto en los campos de entrada */
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"] {
+    background-color: #070B0C; /* Cambio del color de fondo del botón */
+    color: #fff; /* Color del texto del botón */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #B4AFB3; /* Cambio del color del botón al pasar el cursor */
+}
+

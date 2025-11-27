@@ -1,0 +1,65 @@
+/* Estilo para el banner */
+.banner {
+    background-image: url('ban.jpg'); /* Agrega la URL de tu imagen de fondo */
+    background-position: center;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    background-color: #070B0C; /* Nuevo color de fondo */
+}
+
+/* Estilo para el texto en el banner */
+.texto {
+    max-width: 800px;
+    padding: 20px;
+}
+
+.texto h1 {
+    font-size: 36px;
+    margin: 0;
+    color: #fff; /* Nuevo color del texto */
+}
+
+.texto p {
+    font-size: 18px;
+    margin: 20px 0;
+    color: #5F7077; /* Nuevo color del texto */
+}
+
+/* Estilo para el botón */
+.boton {
+    display: inline-block;
+    background-color: #ff6600; /* Color del botón */
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #ff4500; /* Color del botón al pasar el cursor */
+}
+
+/* Animación para el banner */
+@keyframes movimiento {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(10px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.banner {
+    animation: movimiento 10s infinite; /* Cambia la duración de la animación según tus preferencias */
+}

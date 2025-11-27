@@ -1,0 +1,77 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: right; /* Alineación a la derecha */
+    background-color: #1C272D; /* Color de fondo */
+}
+
+/* Estilo para el contenedor del formulario */
+.contenedor-formulario {
+    width: 30%; /* Ancho del 20% de la pantalla */
+    float: right; /* Alineación a la derecha */
+}
+
+/* Estilo para el formulario de música */
+.formulario-musica {
+    background-color: #46574D; /* Color de fondo */
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.formulario-musica h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: right; /* Alineación a la derecha */
+    color: #5F7077; /* Color del texto */
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: right; /* Alineación a la derecha */
+    color: #1D2F47; /* Color del texto */
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #EDDCE2; /* Color del borde */
+    border-radius: 5px;
+    background-color: #EDDCE2; /* Color de fondo de los campos de entrada */
+    color: #fff; /* Color del texto en los campos de entrada */
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #EDDCE2; /* Color del borde */
+    border-radius: 5px;
+    background-color: #1C272D; /* Color de fondo */
+    color: #fff; /* Color del texto */
+}
+
+input[type="submit"] {
+    background-color: #5F7077; /* Color de fondo del botón */
+    color: #fff; /* Color del texto del botón */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #1D2F47; /* Color del botón al pasar el cursor */
+}

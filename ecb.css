@@ -1,0 +1,39 @@
+/* Estilo para la cabecera */
+.cabecera {
+    background-color: #070B0C; /* Color de fondo de la cabecera */
+    color: #5F7077; /* Color del texto en la cabecera */
+    padding: 20px 0;
+}
+
+/* Estilo para el contenedor principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilo para el logo */
+.logo a {
+    color: #5F7077; /* Color del texto del logo */
+    font-size: 24px;
+    text-decoration: none;
+}
+
+/* Estilo para el menú de navegación */
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+.menu ul li a {
+    color: #5F7077; /* Color de los enlaces del menú */
+    text-decoration: none;
+    font-size: 16px;
+}

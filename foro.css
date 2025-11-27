@@ -1,0 +1,81 @@
+/* Estilo para la sección del foro de música */
+.foro-musica {
+    background-color: #1C272D;
+    color: #fff;
+    padding: 20px;
+}
+
+/* Estilo para los títulos */
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #5F7077;
+}
+
+/* Estilo para la sección de comentarios */
+.comentarios {
+    border: 1px solid #46574D;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/* Estilo para un comentario individual */
+.comentario {
+    margin: 10px 0;
+}
+
+/* Estilo para el nombre de usuario en el comentario */
+.comentario h3 {
+    color: #EDDCE2;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* Estilo para el texto del comentario */
+.comentario p {
+    color: #D5D0D4;
+    font-size: 16px;
+}
+
+/* Estilo para el formulario de comentarios */
+.formulario-comentario {
+    border: 1px solid #46574D;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+/* Estilo para las etiquetas de formulario */
+.formulario-comentario label {
+    display: block;
+    color: #EDDCE2;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* Estilo para los campos de entrada de texto y el área de comentario */
+.formulario-comentario input[type="text"],
+.formulario-comentario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #46574D;
+    border-radius: 5px;
+    background-color: #1C272D;
+    color: #EDDCE2;
+}
+
+/* Estilo para el botón de envío */
+.formulario-comentario input[type="submit"] {
+    background-color: #5F7077;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.formulario-comentario input[type="submit"]:hover {
+    background-color: #1D2F47;
+}
+
